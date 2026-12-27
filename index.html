@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Campus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>SMART CAMPUS</h1>
+    <p>AI-Powered Student Helpdesk</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#announcements">Announcements</a>
+    <a href="#complaints">Complaints</a>
+    <a href="#chatbot">AI Helpdesk</a>
+    <a href="#admin">Admin Dashboard</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome to Smart Campus</h2>
+    <p>Your one-stop platform for college information and student support.</p>
+</section>
+
+<section id="announcements">
+    <h2>College Announcements</h2>
+    <p>Welcome students! Check this section for college updates.</p>
+</section>
+
+<section id="complaints">
+
+<section id="history">
+    <h2>My Complaint History</h2>
+    <div id="complaintHistory">
+        No complaints submitted yet.
+    </div>
+</section>
+<section id="admin">
+    <h2>Admin Dashboard</h2>
+    <p>Manage student complaints here.</p>
+
+    <div id="adminComplaints">
+        No complaints available.
+    </div>
+</section>
+    <h2>Register a Complaint</h2>
+    <input type="text" id="student" placeholder="Your Name">
+    <textarea id="complaint" placeholder="Enter your complaint"></textarea>
+    <button onclick="submitComplaint()">Submit</button>
+    <p id="result"></p>
+</section>
+
+<section id="chatbot">
+    <h2>AI Student Helpdesk</h2>
+    <input type="text" id="question" placeholder="Ask a question">
+    <button onclick="askBot()">Ask</button>
+    <p id="answer"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

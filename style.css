@@ -1,0 +1,139 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f3f6fb;
+    color: #263445;
+}
+
+header {
+    background: linear-gradient(120deg, #102b50, #2878b9);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 38px;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+nav {
+    background: #fff;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 3px 12px #dce3ed;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: #164675;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #2696dc;
+}
+
+section {
+    background: white;
+    margin: 28px auto;
+    padding: 30px;
+    width: 88%;
+    max-width: 1000px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(30,60,90,0.08);
+}
+
+#home {
+    background: linear-gradient(120deg, #e1f1ff, #ffffff);
+    padding: 50px 30px;
+}
+
+h2 {
+    color: #164675;
+    margin-bottom: 18px;
+    font-size: 25px;
+}
+
+section p {
+    line-height: 1.7;
+}
+
+input, textarea {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin: 15px 0;
+    border: 1px solid #d1dce8;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: #2789cf;
+}
+
+textarea {
+    height: 110px;
+    resize: vertical;
+}
+
+button {
+    background: #2479b9;
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #164675;
+}
+
+#result, #answer {
+    margin-top: 15px;
+    color: #16834a;
+    font-weight: bold;
+}
+
+footer {
+    background: #102b50;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section {
+        width: 94%;
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+}
